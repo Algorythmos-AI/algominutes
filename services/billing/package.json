@@ -17,10 +17,10 @@
     "@algominutes/ai": "*",
     "@algominutes/db": "*",
     "express": "^4.21.2",
-    "firebase-admin": "^14.5.0",
+    "firebase-admin": "^14.7.0",
     "googleapis": "^187.0.0",
     "helmet": "^8.1.0",
-    "stripe": "^23.0.0",
-    "tsx": "^4.21.0"
+    "stripe": "^23.3.0",
+    "tsx": "^4.23.16"
   }
 }

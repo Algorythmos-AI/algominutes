@@ -18,11 +18,11 @@
     "@algominutes/contracts": "*",
     "@algominutes/db": "*",
     "cors": "^2.8.6",
-    "docx": "^9.13.0",
+    "docx": "^9.17.0",
     "express": "^4.21.2",
-    "firebase-admin": "^14.5.0",
+    "firebase-admin": "^14.7.0",
     "google-auth-library": "^9.15.0",
     "helmet": "^8.1.0",
-    "tsx": "^4.21.0"
+    "tsx": "^4.23.16"
   }
 }

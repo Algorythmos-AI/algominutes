@@ -9,10 +9,10 @@
   },
   "dependencies": {
     "express": "^4.21.2",
-    "firebase-admin": "^14.5.0",
+    "firebase-admin": "^14.7.0",
     "@algominutes/ai": "*",
     "@algominutes/db": "*",
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.16"
   },
   "engines": {
     "node": ">=24"
