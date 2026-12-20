@@ -18,9 +18,9 @@
     "@algominutes/db": "*",
     "@google-cloud/storage": "^8.4.0",
     "express": "^4.21.2",
-    "firebase-admin": "^14.5.0",
+    "firebase-admin": "^14.7.0",
     "google-auth-library": "^9.15.0",
     "helmet": "^8.1.0",
-    "tsx": "^4.21.0"
+    "tsx": "^4.23.16"
   }
 }
